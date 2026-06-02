@@ -1,0 +1,20 @@
+2026-06-02T16:37:24 | INFO     | ============================================================
+2026-06-02T16:37:24 | INFO     | JOB START — MLOps Rolling Mean Signal Generator
+2026-06-02T16:37:24 | INFO     | ============================================================
+2026-06-02T16:37:24 | INFO     | Input   : data.csv
+2026-06-02T16:37:24 | INFO     | Config  : config.yaml
+2026-06-02T16:37:24 | INFO     | Output  : metrics.json
+2026-06-02T16:37:24 | INFO     | Log file: run.log
+2026-06-02T16:37:24 | INFO     | Loading config from: config.yaml
+2026-06-02T16:37:24 | INFO     | Config validated — seed=42 | window=5 | version=v1
+2026-06-02T16:37:24 | INFO     | NumPy random seed set to: 42
+2026-06-02T16:37:24 | INFO     | Loading dataset from: data.csv
+2026-06-02T16:37:24 | INFO     | Dataset loaded — rows=10000 | columns=['timestamp', 'open', 'high', 'low', 'close', 'volume']
+2026-06-02T16:37:24 | INFO     | Computing rolling mean with window=5 ...
+2026-06-02T16:37:24 | INFO     | First 4 rows excluded from signal computation (window warm-up, window=5)
+2026-06-02T16:37:24 | INFO     | Generating binary signals ...
+2026-06-02T16:37:24 | INFO     | Signal generation complete — rows_processed=9996 | signal_rate=0.537715
+2026-06-02T16:37:24 | INFO     | Metrics written to: metrics.json
+2026-06-02T16:37:24 | INFO     | ============================================================
+2026-06-02T16:37:24 | INFO     | JOB END — status=success | latency_ms=17 | rows_processed=9996 | signal_rate=0.537715
+2026-06-02T16:37:24 | INFO     | ============================================================

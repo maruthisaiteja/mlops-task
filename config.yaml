@@ -1,0 +1,7 @@
+# MLOps Batch Job Configuration
+# Version: v1
+# Description: Config for rolling mean signal generation pipeline
+
+seed: 42
+window: 5
+version: "v1"
